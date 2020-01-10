@@ -40,7 +40,7 @@ understood.
 
 ## Part III
 
-1. This is also given in the code le. In this code, the values are replaced in each iteration to save memory
+1. This is also given in the code file. In this code, the values are replaced in each iteration to save memory
 and to process efficiently.
 
 
